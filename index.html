@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yummo Support — Feed Animals &amp; Learn</title>
+<meta name="description" content="Help and contact for Yummo: Feed Animals &amp; Learn, an ad-free educational game for kids ages 2–5.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Karla:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --pistachio:#F2F7E9;
+    --cream:#FFFDF6;
+    --forest:#0E4F3C;
+    --moss:#4A7A5E;
+    --mango:#FF8A3D;
+    --berry:#E2496A;
+    --rule:#D9E6CE;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--pistachio);
+    color:var(--forest);
+    font-family:"Karla",system-ui,-apple-system,sans-serif;
+    font-size:17px;
+    line-height:1.65;
+  }
+  .wrap{max-width:660px;margin:0 auto;padding:0 22px 80px}
+
+  /* ---- Header: the plate ---- */
+  header{padding:56px 0 40px;text-align:center}
+  .plate{
+    width:132px;height:132px;margin:0 auto 26px;
+    border-radius:50%;
+    background:var(--cream);
+    border:3px solid var(--forest);
+    box-shadow:0 8px 0 var(--rule);
+    display:flex;align-items:center;justify-content:center;
+    font-size:58px;line-height:1;
+  }
+  .bite{display:inline-block;animation:chomp 2.8s ease-in-out infinite;transform-origin:60% 70%}
+  @keyframes chomp{
+    0%,72%,100%{transform:rotate(0) scale(1)}
+    78%{transform:rotate(-7deg) scale(1.08)}
+    84%{transform:rotate(4deg) scale(.96)}
+    90%{transform:rotate(0) scale(1.04)}
+  }
+  h1{
+    font-family:"Fredoka",sans-serif;font-weight:700;
+    font-size:clamp(2.1rem,7vw,3rem);line-height:1.05;
+    margin:0 0 10px;letter-spacing:-.01em;
+  }
+  .tagline{margin:0;color:var(--moss);font-size:1.05rem}
+
+  /* ---- Cards ---- */
+  section{
+    background:var(--cream);
+    border:2px solid var(--forest);
+    border-radius:22px;
+    padding:26px 26px 22px;
+    margin:0 0 22px;
+    box-shadow:0 5px 0 var(--rule);
+  }
+  h2{
+    font-family:"Fredoka",sans-serif;font-weight:600;
+    font-size:1.32rem;margin:0 0 14px;
+    display:flex;align-items:center;gap:10px;
+  }
+  h2 .ico{font-size:1.5rem}
+  h3{
+    font-family:"Fredoka",sans-serif;font-weight:500;
+    font-size:1.03rem;margin:22px 0 4px;color:var(--forest);
+  }
+  h3:first-of-type{margin-top:0}
+  p{margin:0 0 12px}
+  p:last-child{margin-bottom:0}
+  ul{margin:0 0 12px;padding-left:1.15em}
+  li{margin-bottom:6px}
+  a{color:var(--berry);text-decoration-thickness:2px;text-underline-offset:3px}
+  a:hover{color:var(--mango)}
+  a:focus-visible{outline:3px solid var(--mango);outline-offset:3px;border-radius:4px}
+
+  /* ---- Contact block ---- */
+  .contact{
+    background:var(--forest);border-color:var(--forest);
+    color:var(--cream);text-align:center;box-shadow:0 5px 0 #093528;
+  }
+  .contact h2{justify-content:center;color:var(--cream)}
+  .contact p{color:#CFE3D6}
+  .mail{
+    display:inline-block;margin:8px 0 4px;
+    font-family:"Fredoka",sans-serif;font-weight:600;
+    font-size:clamp(1rem,4.4vw,1.35rem);
+    color:var(--pistachio);background:rgba(255,255,255,.09);
+    border:2px solid var(--mango);border-radius:14px;
+    padding:11px 20px;text-decoration:none;word-break:break-all;
+  }
+  .mail:hover{background:var(--mango);color:var(--forest)}
+  .reply{font-size:.9rem;margin-top:14px}
+
+  footer{
+    text-align:center;font-size:.88rem;color:var(--moss);
+    border-top:2px dashed var(--rule);padding-top:24px;margin-top:6px;
+  }
+  footer a{color:var(--moss)}
+
+  @media (prefers-reduced-motion:reduce){
+    .bite{animation:none}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="plate"><span class="bite">🐰</span></div>
+    <h1>Yummo Support</h1>
+    <p class="tagline">Feed Animals &amp; Learn — ad-free fun for ages 2–5</p>
+  </header>
+
+  <section class="contact">
+    <h2><span class="ico">✉️</span> Get in touch</h2>
+    <p>Question, bug, or purchase problem? Write to Ahmed — a real person reads every message.</p>
+    <a class="mail" href="mailto:echennoufiahmed@gmail.com?subject=Yummo%20Support">echennoufiahmed@gmail.com</a>
+    <p class="reply">Replies usually arrive within 48 hours. Please include your device model and iOS version.</p>
+  </section>
+
+  <section>
+    <h2><span class="ico">🍎</span> How to play</h2>
+    <p>Pick a hungry animal, then drag a food onto it. The right food gets a happy chomp and a star. The wrong food gets a playful "Yuck!" — nothing is ever marked wrong, and nobody loses. After three meals, the animal shares a fun fact about what it really eats.</p>
+    <p>No reading is required, so most children can play on their own from about age two.</p>
+  </section>
+
+  <section>
+    <h2><span class="ico">🔒</span> Purchases &amp; parental gate</h2>
+    <h3>Unlocking all animals</h3>
+    <p>Yummo is free with five animals. One optional purchase unlocks the full set of twelve, forever. There is no subscription and no recurring charge.</p>
+    <h3>Restoring a purchase</h3>
+    <p>New device, or reinstalled the app? Open the unlock screen and tap <strong>Restore Purchases</strong>. Make sure you are signed in with the same Apple Account used for the original purchase.</p>
+    <h3>Keeping kids out of the store</h3>
+    <p>Every purchase sits behind a parental gate that children cannot pass. For extra control, turn on Screen Time → Content &amp; Privacy Restrictions → In-App Purchases on the device.</p>
+    <h3>Refunds</h3>
+    <p>Apple handles all refunds. Request one at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+  </section>
+
+  <section>
+    <h2><span class="ico">🛠️</span> Something not working?</h2>
+    <h3>No sound</h3>
+    <p>Check the silent switch on the side of the device and make sure the volume is up. Yummo follows the ringer setting.</p>
+    <h3>The app won't open or a screen is blank</h3>
+    <p>Close Yummo fully, then reopen it. If that doesn't help, restart the device. Still stuck? Email the details and we'll fix it in the next update.</p>
+    <h3>Playing offline</h3>
+    <p>Yummo works with no internet connection at all — ideal for cars, planes, and waiting rooms.</p>
+  </section>
+
+  <section>
+    <h2><span class="ico">🛡️</span> Safe by design</h2>
+    <ul>
+      <li>No ads, ever — including no ads for other apps</li>
+      <li>No third-party trackers or analytics</li>
+      <li>No chat, no social features, no links a child can tap</li>
+      <li>No personal data collected</li>
+    </ul>
+    <p>Read the full <a href="privacy.html">Privacy Policy</a>.</p>
+  </section>
+
+  <footer>
+    <p>Yummo: Feed Animals &amp; Learn — made by Ahmed<br>
+    <a href="privacy.html">Privacy Policy</a> · <a href="mailto:echennoufiahmed@gmail.com">Contact</a></p>
+  </footer>
+
+</div>
+</body>
+</html>
